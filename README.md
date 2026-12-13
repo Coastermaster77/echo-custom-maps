@@ -12,7 +12,7 @@ Custom maps for Echo VR on PC and Quest, with an installer.
 
 - **Ring Race** (19 courses), PC and Quest. Needs the ring race mod, which the installer adds on PC.
 - **New arenas** (PC only): Ring Gauntlet, Cargo Stacks, Baffles, Catwalks, Reactor Core, Diagonals.
-- **Tower Easy** and **Tower Hard**: the Deep Dip towers as plain levels, no mods needed (PC and Quest).
+- **Tower Easy** and **Tower Hard**: Deep Dip themed map ideas. (PC and Quest).
 - **Stack**, **Mini** and **Ult Defense** (half court), PC only.
 - **Ghost 1 to 5** and the **Trennis Lobby**, PC only. The Trennis Lobby is written over the main lobby for every match (pick "(stock lobby)" in the lobby list to put the normal one back).
 
