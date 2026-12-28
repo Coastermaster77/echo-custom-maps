@@ -6,7 +6,9 @@ Custom maps for Echo VR on PC and Quest, with an installer.
 
 1. Download this repository (green **Code** button, **Download ZIP**) and unzip it.
 2. Double-click **Get Custom Maps.bat**. It downloads the maps (about 3 GB), unpacks them and starts the installer.
-3. In the installer tick the maps you want (it shows how much of the game's room they take and will not let you tick too many) and press Install. Close Echo VR first.
+3. In the installer tick the maps you want (you can tick them all) and press Install. Close Echo VR first.
+
+When there is a new map or an update, the installer asks **Update now?** as it opens. Say yes, then press **Install**.
 
 ## Quest: install (no PC, no cable)
 
@@ -41,9 +43,12 @@ Close Echo VR, open the app, tick or untick, press **Apply**, then start Echo.
 ### Removing it
 Open the app and press **Put the original Echo back**, then **Update** or **Install**.
 
-While it is set up, Echo's own updates are switched off. Not every map is tested, and some maps' extra game features are not included.
+### Updates
+When there is a new mod or a changed map, open the app: it shows **UPDATE**. Press it, then **Update** in the box that appears. If you installed this app before 28 December, download it again from this page once.
 
-Quest custom maps use code from [EVR-Runtime](https://github.com/echo-vrce/EVR-Runtime) by heisthecat31 and contributors. The runtime files in that release are EVR-Runtime 1.0.7, changed to add custom maps. Its LICENSE and NOTICE are attached to the release.
+Racing maps include their checkpoints and laps, a helmet display, and seeing players who are far away. While it is set up, Echo's own updates are switched off. Not every map is tested, and some maps' extra game features are not included.
+
+Quest custom maps use code from [EVR-Runtime](https://github.com/echo-vrce/EVR-Runtime), made by many contributors. The runtime files in that release are EVR-Runtime 1.0.7, changed to add custom maps. Its LICENSE and NOTICE are attached to the release.
 
 ## Known limits
 
