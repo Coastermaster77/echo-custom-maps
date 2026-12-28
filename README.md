@@ -16,7 +16,7 @@ Custom maps for Echo VR on PC and Quest, with an installer.
 1. Put the headset on and open **Browser**.
 2. Go to `github.com/Coastermaster77/echo-custom-maps/releases/tag/quest-maps`
 3. Scroll down to **Assets** and press **EchoCustomMaps.apk**. (If you cannot see it, press **Show all assets**.)
-4. When the download finishes, open it from the browser's download list and press **Install**. If the headset asks you to allow installing from this source, allow it, then press **Install** again.
+4. When the download finishes, open the **Files** app and find `EchoCustomMaps.apk`. Press the **⋯** next to it, choose **Open with**, then **Package installer**, and press **Install**. If the headset asks you to allow installing from this source, allow it, then try again.
 
 ### Set it up (first time only)
 5. Close Echo VR.
